@@ -1,0 +1,29 @@
+version: 2
+
+models:
+  - name: mart_city_daily
+    description: "daily citywide Citi Bike usage metrics for executive dashboarding"
+
+    columns:
+      - name: date_day
+        description: "trip start date"
+        tests:
+          - not_null
+          - unique
+
+      - name: total_trips
+        description: "total number of trips started on this date"
+        tests:
+          - not_null
+
+      - name: member_trips
+        description: "number of trips taken by members"
+
+      - name: casual_trips
+        description: "number of trips taken by casual riders"
+
+      - name: member_trip_share
+        description: "share of trips taken by members"
+
+      - name: avg_trip_duration_minutes
+        description: "average trip duration in minutes"

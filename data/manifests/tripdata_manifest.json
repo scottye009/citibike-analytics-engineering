@@ -1,0 +1,1032 @@
+[
+  {
+    "month": "202401",
+    "zip_filename": "202401-citibike-tripdata.zip",
+    "zip_path": "data/raw_zip/202401-citibike-tripdata.zip",
+    "csv_files": [
+      "202401-citibike-tripdata_1.csv",
+      "202401-citibike-tripdata_2.csv"
+    ],
+    "extracted_paths": [
+      "data/raw_unzipped/202401/202401-citibike-tripdata_1.csv",
+      "data/raw_unzipped/202401/202401-citibike-tripdata_2.csv"
+    ],
+    "status": "extracted",
+    "zip_size_bytes": 369035302,
+    "total_extracted_size_bytes": 369035008,
+    "sha256": "0a2e81eacd7bf3890712de8f2a1b56bda985c17d9e61b08acf5e7c7ec9f20eb0",
+    "columns": [
+      "ride_id",
+      "rideable_type",
+      "started_at",
+      "ended_at",
+      "start_station_name",
+      "start_station_id",
+      "end_station_name",
+      "end_station_id",
+      "start_lat",
+      "start_lng",
+      "end_lat",
+      "end_lng",
+      "member_casual"
+    ],
+    "processed_at": "2026-04-29T23:22:53+00:00",
+    "notes": "skipped-existing-csv"
+  },
+  {
+    "month": "202402",
+    "zip_filename": "202402-citibike-tripdata.zip",
+    "zip_path": "data/raw_zip/202402-citibike-tripdata.zip",
+    "csv_files": [
+      "202402-citibike-tripdata_1.csv",
+      "202402-citibike-tripdata_2.csv",
+      "202402-citibike-tripdata_3.csv"
+    ],
+    "extracted_paths": [
+      "data/raw_unzipped/202402/202402-citibike-tripdata_1.csv",
+      "data/raw_unzipped/202402/202402-citibike-tripdata_2.csv",
+      "data/raw_unzipped/202402/202402-citibike-tripdata_3.csv"
+    ],
+    "status": "extracted",
+    "zip_size_bytes": 414712349,
+    "total_extracted_size_bytes": 414711919,
+    "sha256": "f0209d02b862ec7422ea251f55626c007c8289adb62230e870ed7da24ef77f05",
+    "columns": [
+      "ride_id",
+      "rideable_type",
+      "started_at",
+      "ended_at",
+      "start_station_name",
+      "start_station_id",
+      "end_station_name",
+      "end_station_id",
+      "start_lat",
+      "start_lng",
+      "end_lat",
+      "end_lng",
+      "member_casual"
+    ],
+    "processed_at": "2026-04-29T23:22:53+00:00",
+    "notes": "skipped-existing-csv"
+  },
+  {
+    "month": "202403",
+    "zip_filename": "202403-citibike-tripdata.zip",
+    "zip_path": "data/raw_zip/202403-citibike-tripdata.zip",
+    "csv_files": [
+      "202403-citibike-tripdata_1.csv",
+      "202403-citibike-tripdata_2.csv",
+      "202403-citibike-tripdata_3.csv"
+    ],
+    "extracted_paths": [
+      "data/raw_unzipped/202403/202403-citibike-tripdata_1.csv",
+      "data/raw_unzipped/202403/202403-citibike-tripdata_2.csv",
+      "data/raw_unzipped/202403/202403-citibike-tripdata_3.csv"
+    ],
+    "status": "extracted",
+    "zip_size_bytes": 520746126,
+    "total_extracted_size_bytes": 520745696,
+    "sha256": "d1a58caa37a66bbe6477680f3fba283f6f638475855591a4a2e8b73dc4cf8470",
+    "columns": [
+      "ride_id",
+      "rideable_type",
+      "started_at",
+      "ended_at",
+      "start_station_name",
+      "start_station_id",
+      "end_station_name",
+      "end_station_id",
+      "start_lat",
+      "start_lng",
+      "end_lat",
+      "end_lng",
+      "member_casual"
+    ],
+    "processed_at": "2026-04-29T23:22:53+00:00",
+    "notes": "skipped-existing-csv"
+  },
+  {
+    "month": "202404",
+    "zip_filename": "202404-citibike-tripdata.zip",
+    "zip_path": "data/raw_zip/202404-citibike-tripdata.zip",
+    "csv_files": [
+      "202404-citibike-tripdata_1.csv",
+      "202404-citibike-tripdata_2.csv",
+      "202404-citibike-tripdata_3.csv",
+      "202404-citibike-tripdata_4.csv"
+    ],
+    "extracted_paths": [
+      "data/raw_unzipped/202404/202404-citibike-tripdata_1.csv",
+      "data/raw_unzipped/202404/202404-citibike-tripdata_2.csv",
+      "data/raw_unzipped/202404/202404-citibike-tripdata_3.csv",
+      "data/raw_unzipped/202404/202404-citibike-tripdata_4.csv"
+    ],
+    "status": "extracted",
+    "zip_size_bytes": 629567797,
+    "total_extracted_size_bytes": 629567231,
+    "sha256": "32b8c4f3677402b8e5981070b288bb88f38fd82c3264d934c1a39c597dc4bed7",
+    "columns": [
+      "ride_id",
+      "rideable_type",
+      "started_at",
+      "ended_at",
+      "start_station_name",
+      "start_station_id",
+      "end_station_name",
+      "end_station_id",
+      "start_lat",
+      "start_lng",
+      "end_lat",
+      "end_lng",
+      "member_casual"
+    ],
+    "processed_at": "2026-04-29T23:22:54+00:00",
+    "notes": "skipped-existing-csv"
+  },
+  {
+    "month": "202405",
+    "zip_filename": "202405-citibike-tripdata.zip",
+    "zip_path": "data/raw_zip/202405-citibike-tripdata.zip",
+    "csv_files": [
+      "202405-citibike-tripdata_1.csv",
+      "202405-citibike-tripdata_2.csv",
+      "202405-citibike-tripdata_3.csv",
+      "202405-citibike-tripdata_4.csv",
+      "202405-citibike-tripdata_5.csv"
+    ],
+    "extracted_paths": [
+      "data/raw_unzipped/202405/202405-citibike-tripdata_1.csv",
+      "data/raw_unzipped/202405/202405-citibike-tripdata_2.csv",
+      "data/raw_unzipped/202405/202405-citibike-tripdata_3.csv",
+      "data/raw_unzipped/202405/202405-citibike-tripdata_4.csv",
+      "data/raw_unzipped/202405/202405-citibike-tripdata_5.csv"
+    ],
+    "status": "extracted",
+    "zip_size_bytes": 809097529,
+    "total_extracted_size_bytes": 809096827,
+    "sha256": "7c557c96b10b12de4391b97963cda166c46dc75a6a2293714c4ba740af740866",
+    "columns": [
+      "ride_id",
+      "rideable_type",
+      "started_at",
+      "ended_at",
+      "start_station_name",
+      "start_station_id",
+      "end_station_name",
+      "end_station_id",
+      "start_lat",
+      "start_lng",
+      "end_lat",
+      "end_lng",
+      "member_casual"
+    ],
+    "processed_at": "2026-04-29T23:22:54+00:00",
+    "notes": "skipped-existing-csv"
+  },
+  {
+    "month": "202406",
+    "zip_filename": "202406-citibike-tripdata.zip",
+    "zip_path": "data/raw_zip/202406-citibike-tripdata.zip",
+    "csv_files": [
+      "202406-citibike-tripdata_1.csv",
+      "202406-citibike-tripdata_2.csv",
+      "202406-citibike-tripdata_3.csv",
+      "202406-citibike-tripdata_4.csv",
+      "202406-citibike-tripdata_5.csv"
+    ],
+    "extracted_paths": [
+      "data/raw_unzipped/202406/202406-citibike-tripdata_1.csv",
+      "data/raw_unzipped/202406/202406-citibike-tripdata_2.csv",
+      "data/raw_unzipped/202406/202406-citibike-tripdata_3.csv",
+      "data/raw_unzipped/202406/202406-citibike-tripdata_4.csv",
+      "data/raw_unzipped/202406/202406-citibike-tripdata_5.csv"
+    ],
+    "status": "extracted",
+    "zip_size_bytes": 936046329,
+    "total_extracted_size_bytes": 936045627,
+    "sha256": "d54f8cb6c953801265448b6835b1aff17ae7cb687caf47fd784b1ff8047df808",
+    "columns": [
+      "ride_id",
+      "rideable_type",
+      "started_at",
+      "ended_at",
+      "start_station_name",
+      "start_station_id",
+      "end_station_name",
+      "end_station_id",
+      "start_lat",
+      "start_lng",
+      "end_lat",
+      "end_lng",
+      "member_casual"
+    ],
+    "processed_at": "2026-04-29T23:22:55+00:00",
+    "notes": "skipped-existing-csv"
+  },
+  {
+    "month": "202407",
+    "zip_filename": "202407-citibike-tripdata.zip",
+    "zip_path": "data/raw_zip/202407-citibike-tripdata.zip",
+    "csv_files": [
+      "202407-citibike-tripdata_1.csv",
+      "202407-citibike-tripdata_2.csv",
+      "202407-citibike-tripdata_3.csv",
+      "202407-citibike-tripdata_4.csv",
+      "202407-citibike-tripdata_5.csv"
+    ],
+    "extracted_paths": [
+      "data/raw_unzipped/202407/202407-citibike-tripdata_1.csv",
+      "data/raw_unzipped/202407/202407-citibike-tripdata_2.csv",
+      "data/raw_unzipped/202407/202407-citibike-tripdata_3.csv",
+      "data/raw_unzipped/202407/202407-citibike-tripdata_4.csv",
+      "data/raw_unzipped/202407/202407-citibike-tripdata_5.csv"
+    ],
+    "status": "extracted",
+    "zip_size_bytes": 923324464,
+    "total_extracted_size_bytes": 923323762,
+    "sha256": "fd5dccd7bd69c499f6d0f78e8b10e91316ff5bfabdf25b7fc0efc3007c27d414",
+    "columns": [
+      "ride_id",
+      "rideable_type",
+      "started_at",
+      "ended_at",
+      "start_station_name",
+      "start_station_id",
+      "end_station_name",
+      "end_station_id",
+      "start_lat",
+      "start_lng",
+      "end_lat",
+      "end_lng",
+      "member_casual"
+    ],
+    "processed_at": "2026-04-29T23:22:56+00:00",
+    "notes": "skipped-existing-csv"
+  },
+  {
+    "month": "202408",
+    "zip_filename": "202408-citibike-tripdata.zip",
+    "zip_path": "data/raw_zip/202408-citibike-tripdata.zip",
+    "csv_files": [
+      "202408-citibike-tripdata_1.csv",
+      "202408-citibike-tripdata_2.csv",
+      "202408-citibike-tripdata_3.csv",
+      "202408-citibike-tripdata_4.csv",
+      "202408-citibike-tripdata_5.csv"
+    ],
+    "extracted_paths": [
+      "data/raw_unzipped/202408/202408-citibike-tripdata_1.csv",
+      "data/raw_unzipped/202408/202408-citibike-tripdata_2.csv",
+      "data/raw_unzipped/202408/202408-citibike-tripdata_3.csv",
+      "data/raw_unzipped/202408/202408-citibike-tripdata_4.csv",
+      "data/raw_unzipped/202408/202408-citibike-tripdata_5.csv"
+    ],
+    "status": "extracted",
+    "zip_size_bytes": 900042686,
+    "total_extracted_size_bytes": 900041984,
+    "sha256": "9d28e1c00036b880ba42a57acecc529427efd95a272221c3e47f9065a3f63a36",
+    "columns": [
+      "ride_id",
+      "rideable_type",
+      "started_at",
+      "ended_at",
+      "start_station_name",
+      "start_station_id",
+      "end_station_name",
+      "end_station_id",
+      "start_lat",
+      "start_lng",
+      "end_lat",
+      "end_lng",
+      "member_casual"
+    ],
+    "processed_at": "2026-04-29T23:22:57+00:00",
+    "notes": "skipped-existing-csv"
+  },
+  {
+    "month": "202409",
+    "zip_filename": "202409-citibike-tripdata.zip",
+    "zip_path": "data/raw_zip/202409-citibike-tripdata.zip",
+    "csv_files": [
+      "202409-citibike-tripdata_1.csv",
+      "202409-citibike-tripdata_2.csv",
+      "202409-citibike-tripdata_3.csv",
+      "202409-citibike-tripdata_4.csv",
+      "202409-citibike-tripdata_5.csv"
+    ],
+    "extracted_paths": [
+      "data/raw_unzipped/202409/202409-citibike-tripdata_1.csv",
+      "data/raw_unzipped/202409/202409-citibike-tripdata_2.csv",
+      "data/raw_unzipped/202409/202409-citibike-tripdata_3.csv",
+      "data/raw_unzipped/202409/202409-citibike-tripdata_4.csv",
+      "data/raw_unzipped/202409/202409-citibike-tripdata_5.csv"
+    ],
+    "status": "extracted",
+    "zip_size_bytes": 976527118,
+    "total_extracted_size_bytes": 976526416,
+    "sha256": "eb1f0c66ab9da721f3f909fc0356c30a236bb79c2b2320977ccd39b2be4f00c8",
+    "columns": [
+      "ride_id",
+      "rideable_type",
+      "started_at",
+      "ended_at",
+      "start_station_name",
+      "start_station_id",
+      "end_station_name",
+      "end_station_id",
+      "start_lat",
+      "start_lng",
+      "end_lat",
+      "end_lng",
+      "member_casual"
+    ],
+    "processed_at": "2026-04-29T23:22:57+00:00",
+    "notes": "skipped-existing-csv"
+  },
+  {
+    "month": "202410",
+    "zip_filename": "202410-citibike-tripdata.zip",
+    "zip_path": "data/raw_zip/202410-citibike-tripdata.zip",
+    "csv_files": [
+      "202410-citibike-tripdata_1.csv",
+      "202410-citibike-tripdata_2.csv",
+      "202410-citibike-tripdata_3.csv",
+      "202410-citibike-tripdata_4.csv",
+      "202410-citibike-tripdata_5.csv",
+      "202410-citibike-tripdata_6.csv"
+    ],
+    "extracted_paths": [
+      "data/raw_unzipped/202410/202410-citibike-tripdata_1.csv",
+      "data/raw_unzipped/202410/202410-citibike-tripdata_2.csv",
+      "data/raw_unzipped/202410/202410-citibike-tripdata_3.csv",
+      "data/raw_unzipped/202410/202410-citibike-tripdata_4.csv",
+      "data/raw_unzipped/202410/202410-citibike-tripdata_5.csv",
+      "data/raw_unzipped/202410/202410-citibike-tripdata_6.csv"
+    ],
+    "status": "extracted",
+    "zip_size_bytes": 1006602893,
+    "total_extracted_size_bytes": 1006602055,
+    "sha256": "44c1fa43aa217dd742f04ebe2ce3b7f533bb27ff01d358bf6d41f83e92a7fbc2",
+    "columns": [
+      "ride_id",
+      "rideable_type",
+      "started_at",
+      "ended_at",
+      "start_station_name",
+      "start_station_id",
+      "end_station_name",
+      "end_station_id",
+      "start_lat",
+      "start_lng",
+      "end_lat",
+      "end_lng",
+      "member_casual"
+    ],
+    "processed_at": "2026-04-29T23:22:58+00:00",
+    "notes": "skipped-existing-csv"
+  },
+  {
+    "month": "202411",
+    "zip_filename": "202411-citibike-tripdata.zip",
+    "zip_path": "data/raw_zip/202411-citibike-tripdata.zip",
+    "csv_files": [
+      "202411-citibike-tripdata_1.csv",
+      "202411-citibike-tripdata_2.csv",
+      "202411-citibike-tripdata_3.csv",
+      "202411-citibike-tripdata_4.csv"
+    ],
+    "extracted_paths": [
+      "data/raw_unzipped/202411/202411-citibike-tripdata_1.csv",
+      "data/raw_unzipped/202411/202411-citibike-tripdata_2.csv",
+      "data/raw_unzipped/202411/202411-citibike-tripdata_3.csv",
+      "data/raw_unzipped/202411/202411-citibike-tripdata_4.csv"
+    ],
+    "status": "extracted",
+    "zip_size_bytes": 724347545,
+    "total_extracted_size_bytes": 724346979,
+    "sha256": "92912a6907ea5029907dd6c95d80cbf7cd3560f2da5014ab23dbee1851189a88",
+    "columns": [
+      "ride_id",
+      "rideable_type",
+      "started_at",
+      "ended_at",
+      "start_station_name",
+      "start_station_id",
+      "end_station_name",
+      "end_station_id",
+      "start_lat",
+      "start_lng",
+      "end_lat",
+      "end_lng",
+      "member_casual"
+    ],
+    "processed_at": "2026-04-29T23:22:59+00:00",
+    "notes": "skipped-existing-csv"
+  },
+  {
+    "month": "202412",
+    "zip_filename": "202412-citibike-tripdata.zip",
+    "zip_path": "data/raw_zip/202412-citibike-tripdata.zip",
+    "csv_files": [
+      "202412-citibike-tripdata_1.csv",
+      "202412-citibike-tripdata_2.csv",
+      "202412-citibike-tripdata_3.csv"
+    ],
+    "extracted_paths": [
+      "data/raw_unzipped/202412/202412-citibike-tripdata_1.csv",
+      "data/raw_unzipped/202412/202412-citibike-tripdata_2.csv",
+      "data/raw_unzipped/202412/202412-citibike-tripdata_3.csv"
+    ],
+    "status": "extracted",
+    "zip_size_bytes": 450806412,
+    "total_extracted_size_bytes": 450805982,
+    "sha256": "c83f6e01ef4a288a3940ae08373593bd282cbe7dee6e79a854ba993486b0cdeb",
+    "columns": [
+      "ride_id",
+      "rideable_type",
+      "started_at",
+      "ended_at",
+      "start_station_name",
+      "start_station_id",
+      "end_station_name",
+      "end_station_id",
+      "start_lat",
+      "start_lng",
+      "end_lat",
+      "end_lng",
+      "member_casual"
+    ],
+    "processed_at": "2026-04-29T23:23:00+00:00",
+    "notes": "skipped-existing-csv"
+  },
+  {
+    "month": "202501",
+    "zip_filename": "202501-citibike-tripdata.zip",
+    "zip_path": "data/raw_zip/202501-citibike-tripdata.zip",
+    "csv_files": [
+      "202501-citibike-tripdata_1.csv",
+      "202501-citibike-tripdata_2.csv",
+      "202501-citibike-tripdata_3.csv"
+    ],
+    "extracted_paths": [
+      "data/raw_unzipped/202501/202501-citibike-tripdata_1.csv",
+      "data/raw_unzipped/202501/202501-citibike-tripdata_2.csv",
+      "data/raw_unzipped/202501/202501-citibike-tripdata_3.csv"
+    ],
+    "status": "extracted",
+    "zip_size_bytes": 414213312,
+    "total_extracted_size_bytes": 414212882,
+    "sha256": "ed3b0138903960afe50386ab44fec8bf52d69474b26f5c0af83e648094aea096",
+    "columns": [
+      "ride_id",
+      "rideable_type",
+      "started_at",
+      "ended_at",
+      "start_station_name",
+      "start_station_id",
+      "end_station_name",
+      "end_station_id",
+      "start_lat",
+      "start_lng",
+      "end_lat",
+      "end_lng",
+      "member_casual"
+    ],
+    "processed_at": "2026-04-29T23:23:00+00:00",
+    "notes": "skipped-existing-csv"
+  },
+  {
+    "month": "202502",
+    "zip_filename": "202502-citibike-tripdata.zip",
+    "zip_path": "data/raw_zip/202502-citibike-tripdata.zip",
+    "csv_files": [
+      "202502-citibike-tripdata_1.csv",
+      "202502-citibike-tripdata_2.csv",
+      "202502-citibike-tripdata_3.csv"
+    ],
+    "extracted_paths": [
+      "data/raw_unzipped/202502/202502-citibike-tripdata_1.csv",
+      "data/raw_unzipped/202502/202502-citibike-tripdata_2.csv",
+      "data/raw_unzipped/202502/202502-citibike-tripdata_3.csv"
+    ],
+    "status": "extracted",
+    "zip_size_bytes": 396008433,
+    "total_extracted_size_bytes": 396008003,
+    "sha256": "e4860762fb07561bbda251a20223d996e39c6c2c8bc2592896507bfbaa40ce78",
+    "columns": [
+      "ride_id",
+      "rideable_type",
+      "started_at",
+      "ended_at",
+      "start_station_name",
+      "start_station_id",
+      "end_station_name",
+      "end_station_id",
+      "start_lat",
+      "start_lng",
+      "end_lat",
+      "end_lng",
+      "member_casual"
+    ],
+    "processed_at": "2026-04-29T23:23:00+00:00",
+    "notes": "skipped-existing-csv"
+  },
+  {
+    "month": "202503",
+    "zip_filename": "202503-citibike-tripdata.zip",
+    "zip_path": "data/raw_zip/202503-citibike-tripdata.zip",
+    "csv_files": [
+      "202503-citibike-tripdata_1.csv",
+      "202503-citibike-tripdata_2.csv",
+      "202503-citibike-tripdata_3.csv",
+      "202503-citibike-tripdata_4.csv"
+    ],
+    "extracted_paths": [
+      "data/raw_unzipped/202503/202503-citibike-tripdata_1.csv",
+      "data/raw_unzipped/202503/202503-citibike-tripdata_2.csv",
+      "data/raw_unzipped/202503/202503-citibike-tripdata_3.csv",
+      "data/raw_unzipped/202503/202503-citibike-tripdata_4.csv"
+    ],
+    "status": "extracted",
+    "zip_size_bytes": 618260276,
+    "total_extracted_size_bytes": 618259710,
+    "sha256": "f5cc8c5a4ed99e719a4a9d72014b3b206ab03c2b23ce05a2af4be6564444833f",
+    "columns": [
+      "ride_id",
+      "rideable_type",
+      "started_at",
+      "ended_at",
+      "start_station_name",
+      "start_station_id",
+      "end_station_name",
+      "end_station_id",
+      "start_lat",
+      "start_lng",
+      "end_lat",
+      "end_lng",
+      "member_casual"
+    ],
+    "processed_at": "2026-04-29T23:23:00+00:00",
+    "notes": "skipped-existing-csv"
+  },
+  {
+    "month": "202504",
+    "zip_filename": "202504-citibike-tripdata.zip",
+    "zip_path": "data/raw_zip/202504-citibike-tripdata.zip",
+    "csv_files": [
+      "202504-citibike-tripdata_1.csv",
+      "202504-citibike-tripdata_2.csv",
+      "202504-citibike-tripdata_3.csv",
+      "202504-citibike-tripdata_4.csv"
+    ],
+    "extracted_paths": [
+      "data/raw_unzipped/202504/202504-citibike-tripdata_1.csv",
+      "data/raw_unzipped/202504/202504-citibike-tripdata_2.csv",
+      "data/raw_unzipped/202504/202504-citibike-tripdata_3.csv",
+      "data/raw_unzipped/202504/202504-citibike-tripdata_4.csv"
+    ],
+    "status": "extracted",
+    "zip_size_bytes": 727249076,
+    "total_extracted_size_bytes": 727248510,
+    "sha256": "5bda09477bb675e5a481a6f68acd367c2cae48e745a97011ca8a22c0073cece4",
+    "columns": [
+      "ride_id",
+      "rideable_type",
+      "started_at",
+      "ended_at",
+      "start_station_name",
+      "start_station_id",
+      "end_station_name",
+      "end_station_id",
+      "start_lat",
+      "start_lng",
+      "end_lat",
+      "end_lng",
+      "member_casual"
+    ],
+    "processed_at": "2026-04-29T23:23:01+00:00",
+    "notes": "skipped-existing-csv"
+  },
+  {
+    "month": "202505",
+    "zip_filename": "202505-citibike-tripdata.zip",
+    "zip_path": "data/raw_zip/202505-citibike-tripdata.zip",
+    "csv_files": [
+      "202505-citibike-tripdata_1.csv",
+      "202505-citibike-tripdata_2.csv",
+      "202505-citibike-tripdata_3.csv",
+      "202505-citibike-tripdata_4.csv",
+      "202505-citibike-tripdata_5.csv"
+    ],
+    "extracted_paths": [
+      "data/raw_unzipped/202505/202505-citibike-tripdata_1.csv",
+      "data/raw_unzipped/202505/202505-citibike-tripdata_2.csv",
+      "data/raw_unzipped/202505/202505-citibike-tripdata_3.csv",
+      "data/raw_unzipped/202505/202505-citibike-tripdata_4.csv",
+      "data/raw_unzipped/202505/202505-citibike-tripdata_5.csv"
+    ],
+    "status": "extracted",
+    "zip_size_bytes": 844446636,
+    "total_extracted_size_bytes": 844445934,
+    "sha256": "0f5edc46361c4581c614a19cb697271b6f04143f6648b56da8fc18f7310ab103",
+    "columns": [
+      "ride_id",
+      "rideable_type",
+      "started_at",
+      "ended_at",
+      "start_station_name",
+      "start_station_id",
+      "end_station_name",
+      "end_station_id",
+      "start_lat",
+      "start_lng",
+      "end_lat",
+      "end_lng",
+      "member_casual"
+    ],
+    "processed_at": "2026-04-29T23:23:01+00:00",
+    "notes": "skipped-existing-csv"
+  },
+  {
+    "month": "202506",
+    "zip_filename": "202506-citibike-tripdata.zip",
+    "zip_path": "data/raw_zip/202506-citibike-tripdata.zip",
+    "csv_files": [
+      "202506-citibike-tripdata_1.csv",
+      "202506-citibike-tripdata_2.csv",
+      "202506-citibike-tripdata_3.csv",
+      "202506-citibike-tripdata_4.csv",
+      "202506-citibike-tripdata_5.csv"
+    ],
+    "extracted_paths": [
+      "data/raw_unzipped/202506/202506-citibike-tripdata_1.csv",
+      "data/raw_unzipped/202506/202506-citibike-tripdata_2.csv",
+      "data/raw_unzipped/202506/202506-citibike-tripdata_3.csv",
+      "data/raw_unzipped/202506/202506-citibike-tripdata_4.csv",
+      "data/raw_unzipped/202506/202506-citibike-tripdata_5.csv"
+    ],
+    "status": "extracted",
+    "zip_size_bytes": 929043436,
+    "total_extracted_size_bytes": 929042734,
+    "sha256": "fdc15ebc98ddef6ffa6825a71616e2f704def8376590881f91b0109cd2d81f9b",
+    "columns": [
+      "ride_id",
+      "rideable_type",
+      "started_at",
+      "ended_at",
+      "start_station_name",
+      "start_station_id",
+      "end_station_name",
+      "end_station_id",
+      "start_lat",
+      "start_lng",
+      "end_lat",
+      "end_lng",
+      "member_casual"
+    ],
+    "processed_at": "2026-04-29T23:23:02+00:00",
+    "notes": "skipped-existing-csv"
+  },
+  {
+    "month": "202507",
+    "zip_filename": "202507-citibike-tripdata.zip",
+    "zip_path": "data/raw_zip/202507-citibike-tripdata.zip",
+    "csv_files": [
+      "202507-citibike-tripdata_1.csv",
+      "202507-citibike-tripdata_2.csv",
+      "202507-citibike-tripdata_3.csv",
+      "202507-citibike-tripdata_4.csv",
+      "202507-citibike-tripdata_5.csv"
+    ],
+    "extracted_paths": [
+      "data/raw_unzipped/202507/202507-citibike-tripdata_1.csv",
+      "data/raw_unzipped/202507/202507-citibike-tripdata_2.csv",
+      "data/raw_unzipped/202507/202507-citibike-tripdata_3.csv",
+      "data/raw_unzipped/202507/202507-citibike-tripdata_4.csv",
+      "data/raw_unzipped/202507/202507-citibike-tripdata_5.csv"
+    ],
+    "status": "extracted",
+    "zip_size_bytes": 973875638,
+    "total_extracted_size_bytes": 973874936,
+    "sha256": "5c336f33986e229203308f1e177f42d46bce3c6a3a85aac7d412cd7109b3253b",
+    "columns": [
+      "ride_id",
+      "rideable_type",
+      "started_at",
+      "ended_at",
+      "start_station_name",
+      "start_station_id",
+      "end_station_name",
+      "end_station_id",
+      "start_lat",
+      "start_lng",
+      "end_lat",
+      "end_lng",
+      "member_casual"
+    ],
+    "processed_at": "2026-04-29T23:23:03+00:00",
+    "notes": "skipped-existing-csv"
+  },
+  {
+    "month": "202508",
+    "zip_filename": "202508-citibike-tripdata.zip",
+    "zip_path": "data/raw_zip/202508-citibike-tripdata.zip",
+    "csv_files": [
+      "202508-citibike-tripdata_1.csv",
+      "202508-citibike-tripdata_2.csv",
+      "202508-citibike-tripdata_3.csv",
+      "202508-citibike-tripdata_4.csv",
+      "202508-citibike-tripdata_5.csv",
+      "202508-citibike-tripdata_6.csv"
+    ],
+    "extracted_paths": [
+      "data/raw_unzipped/202508/202508-citibike-tripdata_1.csv",
+      "data/raw_unzipped/202508/202508-citibike-tripdata_2.csv",
+      "data/raw_unzipped/202508/202508-citibike-tripdata_3.csv",
+      "data/raw_unzipped/202508/202508-citibike-tripdata_4.csv",
+      "data/raw_unzipped/202508/202508-citibike-tripdata_5.csv",
+      "data/raw_unzipped/202508/202508-citibike-tripdata_6.csv"
+    ],
+    "status": "extracted",
+    "zip_size_bytes": 1000258641,
+    "total_extracted_size_bytes": 1000257803,
+    "sha256": "c15c6f1a3c3084fa03c012a20f88474907cca74119c31e58eb877b753dbc19b1",
+    "columns": [
+      "ride_id",
+      "rideable_type",
+      "started_at",
+      "ended_at",
+      "start_station_name",
+      "start_station_id",
+      "end_station_name",
+      "end_station_id",
+      "start_lat",
+      "start_lng",
+      "end_lat",
+      "end_lng",
+      "member_casual"
+    ],
+    "processed_at": "2026-04-29T23:23:03+00:00",
+    "notes": "skipped-existing-csv"
+  },
+  {
+    "month": "202509",
+    "zip_filename": "202509-citibike-tripdata.zip",
+    "zip_path": "data/raw_zip/202509-citibike-tripdata.zip",
+    "csv_files": [
+      "202509-citibike-tripdata_1.csv",
+      "202509-citibike-tripdata_2.csv",
+      "202509-citibike-tripdata_3.csv",
+      "202509-citibike-tripdata_4.csv",
+      "202509-citibike-tripdata_5.csv",
+      "202509-citibike-tripdata_6.csv"
+    ],
+    "extracted_paths": [
+      "data/raw_unzipped/202509/202509-citibike-tripdata_1.csv",
+      "data/raw_unzipped/202509/202509-citibike-tripdata_2.csv",
+      "data/raw_unzipped/202509/202509-citibike-tripdata_3.csv",
+      "data/raw_unzipped/202509/202509-citibike-tripdata_4.csv",
+      "data/raw_unzipped/202509/202509-citibike-tripdata_5.csv",
+      "data/raw_unzipped/202509/202509-citibike-tripdata_6.csv"
+    ],
+    "status": "extracted",
+    "zip_size_bytes": 1032411368,
+    "total_extracted_size_bytes": 1032410530,
+    "sha256": "b1721f1f9306daf2ca5aa358efe64c70da7c58cda82ae595692bb2d7cf2d5e46",
+    "columns": [
+      "ride_id",
+      "rideable_type",
+      "started_at",
+      "ended_at",
+      "start_station_name",
+      "start_station_id",
+      "end_station_name",
+      "end_station_id",
+      "start_lat",
+      "start_lng",
+      "end_lat",
+      "end_lng",
+      "member_casual"
+    ],
+    "processed_at": "2026-04-29T23:23:04+00:00",
+    "notes": "skipped-existing-csv"
+  },
+  {
+    "month": "202510",
+    "zip_filename": "202510-citibike-tripdata.zip",
+    "zip_path": "data/raw_zip/202510-citibike-tripdata.zip",
+    "csv_files": [
+      "202510-citibike-tripdata_1.csv",
+      "202510-citibike-tripdata_2.csv",
+      "202510-citibike-tripdata_3.csv",
+      "202510-citibike-tripdata_4.csv",
+      "202510-citibike-tripdata_5.csv"
+    ],
+    "extracted_paths": [
+      "data/raw_unzipped/202510/202510-citibike-tripdata_1.csv",
+      "data/raw_unzipped/202510/202510-citibike-tripdata_2.csv",
+      "data/raw_unzipped/202510/202510-citibike-tripdata_3.csv",
+      "data/raw_unzipped/202510/202510-citibike-tripdata_4.csv",
+      "data/raw_unzipped/202510/202510-citibike-tripdata_5.csv"
+    ],
+    "status": "extracted",
+    "zip_size_bytes": 924115389,
+    "total_extracted_size_bytes": 924114687,
+    "sha256": "6a8ea3a973ed92caa6129795ff5e0cc758aa9d42c81af579b8f1ebf9f555a6be",
+    "columns": [
+      "ride_id",
+      "rideable_type",
+      "started_at",
+      "ended_at",
+      "start_station_name",
+      "start_station_id",
+      "end_station_name",
+      "end_station_id",
+      "start_lat",
+      "start_lng",
+      "end_lat",
+      "end_lng",
+      "member_casual"
+    ],
+    "processed_at": "2026-04-29T23:23:05+00:00",
+    "notes": "skipped-existing-csv"
+  },
+  {
+    "month": "202511",
+    "zip_filename": "202511-citibike-tripdata.zip",
+    "zip_path": "data/raw_zip/202511-citibike-tripdata.zip",
+    "csv_files": [
+      "202511-citibike-tripdata_1.csv",
+      "202511-citibike-tripdata_2.csv",
+      "202511-citibike-tripdata_3.csv",
+      "202511-citibike-tripdata_4.csv"
+    ],
+    "extracted_paths": [
+      "data/raw_unzipped/202511/202511-citibike-tripdata_1.csv",
+      "data/raw_unzipped/202511/202511-citibike-tripdata_2.csv",
+      "data/raw_unzipped/202511/202511-citibike-tripdata_3.csv",
+      "data/raw_unzipped/202511/202511-citibike-tripdata_4.csv"
+    ],
+    "status": "extracted",
+    "zip_size_bytes": 667113932,
+    "total_extracted_size_bytes": 667113366,
+    "sha256": "279fc68f6ebc06dec938c7574f843707b2e86c590b3126050672938ad0a8345f",
+    "columns": [
+      "ride_id",
+      "rideable_type",
+      "started_at",
+      "ended_at",
+      "start_station_name",
+      "start_station_id",
+      "end_station_name",
+      "end_station_id",
+      "start_lat",
+      "start_lng",
+      "end_lat",
+      "end_lng",
+      "member_casual"
+    ],
+    "processed_at": "2026-04-29T23:23:06+00:00",
+    "notes": "skipped-existing-csv"
+  },
+  {
+    "month": "202512",
+    "zip_filename": "202512-citibike-tripdata.zip",
+    "zip_path": "data/raw_zip/202512-citibike-tripdata.zip",
+    "csv_files": [
+      "202512-citibike-tripdata_1.csv",
+      "202512-citibike-tripdata_2.csv",
+      "202512-citibike-tripdata_3.csv"
+    ],
+    "extracted_paths": [
+      "data/raw_unzipped/202512/202512-citibike-tripdata_1.csv",
+      "data/raw_unzipped/202512/202512-citibike-tripdata_2.csv",
+      "data/raw_unzipped/202512/202512-citibike-tripdata_3.csv"
+    ],
+    "status": "extracted",
+    "zip_size_bytes": 407790791,
+    "total_extracted_size_bytes": 407790361,
+    "sha256": "504448a1cd0b8a4630da880a861bc73bbd4d88fad59a66f18ec23a84e5747f45",
+    "columns": [
+      "ride_id",
+      "rideable_type",
+      "started_at",
+      "ended_at",
+      "start_station_name",
+      "start_station_id",
+      "end_station_name",
+      "end_station_id",
+      "start_lat",
+      "start_lng",
+      "end_lat",
+      "end_lng",
+      "member_casual"
+    ],
+    "processed_at": "2026-04-29T23:23:06+00:00",
+    "notes": "skipped-existing-csv"
+  },
+  {
+    "month": "202601",
+    "zip_filename": "202601-citibike-tripdata.zip",
+    "zip_path": "data/raw_zip/202601-citibike-tripdata.zip",
+    "csv_files": [
+      "202601-citibike-tripdata_1.csv",
+      "202601-citibike-tripdata_2.csv"
+    ],
+    "extracted_paths": [
+      "data/raw_unzipped/202601/202601-citibike-tripdata_1.csv",
+      "data/raw_unzipped/202601/202601-citibike-tripdata_2.csv"
+    ],
+    "status": "extracted",
+    "zip_size_bytes": 353829139,
+    "total_extracted_size_bytes": 353828845,
+    "sha256": "8d579be9515f797739f0ff907576da44f25413bc677e1286a876696a71ae9755",
+    "columns": [
+      "ride_id",
+      "rideable_type",
+      "started_at",
+      "ended_at",
+      "start_station_name",
+      "start_station_id",
+      "end_station_name",
+      "end_station_id",
+      "start_lat",
+      "start_lng",
+      "end_lat",
+      "end_lng",
+      "member_casual"
+    ],
+    "processed_at": "2026-04-29T23:23:07+00:00",
+    "notes": "skipped-existing-csv"
+  },
+  {
+    "month": "202602",
+    "zip_filename": "202602-citibike-tripdata.zip",
+    "zip_path": "data/raw_zip/202602-citibike-tripdata.zip",
+    "csv_files": [
+      "202602-citibike-tripdata_1.csv",
+      "202602-citibike-tripdata_2.csv"
+    ],
+    "extracted_paths": [
+      "data/raw_unzipped/202602/202602-citibike-tripdata_1.csv",
+      "data/raw_unzipped/202602/202602-citibike-tripdata_2.csv"
+    ],
+    "status": "extracted",
+    "zip_size_bytes": 237639864,
+    "total_extracted_size_bytes": 237639570,
+    "sha256": "c325264841a272799bee92c89401c6f6162406cc52a5e77283640b152a76a03c",
+    "columns": [
+      "ride_id",
+      "rideable_type",
+      "started_at",
+      "ended_at",
+      "start_station_name",
+      "start_station_id",
+      "end_station_name",
+      "end_station_id",
+      "start_lat",
+      "start_lng",
+      "end_lat",
+      "end_lng",
+      "member_casual"
+    ],
+    "processed_at": "2026-04-29T23:23:07+00:00",
+    "notes": "skipped-existing-csv"
+  },
+  {
+    "month": "202603",
+    "zip_filename": "202603-citibike-tripdata.zip",
+    "zip_path": "data/raw_zip/202603-citibike-tripdata.zip",
+    "csv_files": [
+      "202603-citibike-tripdata_1.csv",
+      "202603-citibike-tripdata_2.csv",
+      "202603-citibike-tripdata_3.csv"
+    ],
+    "extracted_paths": [
+      "data/raw_unzipped/202603/202603-citibike-tripdata_1.csv",
+      "data/raw_unzipped/202603/202603-citibike-tripdata_2.csv",
+      "data/raw_unzipped/202603/202603-citibike-tripdata_3.csv"
+    ],
+    "status": "extracted",
+    "zip_size_bytes": 574841304,
+    "total_extracted_size_bytes": 574840874,
+    "sha256": "358bf569d44f5e69a5453e98ed813b3de2b93b4b1262867f49be72b80fa334ce",
+    "columns": [
+      "ride_id",
+      "rideable_type",
+      "started_at",
+      "ended_at",
+      "start_station_name",
+      "start_station_id",
+      "end_station_name",
+      "end_station_id",
+      "start_lat",
+      "start_lng",
+      "end_lat",
+      "end_lng",
+      "member_casual"
+    ],
+    "processed_at": "2026-04-29T23:23:07+00:00",
+    "notes": "skipped-existing-csv"
+  }
+]

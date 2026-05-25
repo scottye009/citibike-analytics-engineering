@@ -1,0 +1,130 @@
+# Internal documentation (local reference only)
+docs/
+
+# Personal / scratch files
+others/
+
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+citibike_airflow/.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.venv
+venv/
+ENV/
+env/
+.venv/
+env.bak/
+venv.bak/
+
+# Virtual environments
+env/
+venv/
+.venv
+conda-env/
+analytics_env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+
+# dbt
+dbt/citibike_dbt/target/
+dbt/citibike_dbt/dbt_packages/
+dbt/citibike_dbt/logs/
+dbt/citibike_dbt/.dbt/
+
+# Airflow
+airflow/logs/
+airflow/dags/__pycache__/
+airflow-webserver.pid
+
+# Data files (optional - exclude raw/processed data)
+data/raw_zip/
+data/raw_unzipped/
+data/processed_parquet/
+*.parquet
+*.csv
+!tableau/sample_exports/*.csv
+*.zip
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local testing
+test_local/
+sandbox/
+temp/
+
+# Credentials and sensitive files
+*credentials*
+*secret*
+*password*
+*key*
+.aws/
+.gcp/
+
+# Large files
+*.tar.gz
+*.tar
+*.rar
+*.7z
+
+citibike_airflow/include/project/citibike_source/data/
+citibike_airflow/include/dbt/citibike_dbt/target/
+citibike_airflow/include/dbt/citibike_dbt/dbt_packages/
+
+# Airflow copied runtime/project files
+citibike_airflow/include/dbt/
+citibike_airflow/include/project/
+
+# dbt local profiles
+profiles.yml
+**/profiles.yml
+**/.user.yml
+
+# Reference / external projects
+reference--citibike-data-engineering-project-main/
+
+# Tableau temp files
+tableau/.~*
+*.twbr
+
+# Local backup files
+*.backup

@@ -1,0 +1,52 @@
+version: 2
+
+sources:
+  - name: citibike_raw
+    database: citibike_db
+    schema: raw
+    tables:
+      - name: trips_raw
+        description: "Raw Citi Bike trip data loaded from processed Parquet files"
+        columns:
+          - name: ride_id
+            description: "Unique identifier for each trip"
+          - name: rideable_type
+            description: "Type of bike used (classic_bike, electric_bike, docked_bike)"
+          - name: started_at
+            description: "Original start timestamp string"
+          - name: ended_at
+            description: "Original end timestamp string"
+          - name: started_at_ts
+            description: "Start timestamp as timestamp type"
+          - name: ended_at_ts
+            description: "End timestamp as timestamp type"
+          - name: trip_date
+            description: "Date of the trip (extracted from started_at_ts)"
+          - name: start_hour
+            description: "Hour of day when trip started (0-23)"
+          - name: day_of_week
+            description: "Day of week (Monday, Tuesday, etc.)"
+          - name: month_num
+            description: "Month number (1-12)"
+          - name: year
+            description: "Year of the trip"
+          - name: trip_duration_minutes
+            description: "Duration of trip in minutes"
+          - name: start_station_name
+            description: "Name of start station"
+          - name: start_station_id
+            description: "ID of start station"
+          - name: end_station_name
+            description: "Name of end station"
+          - name: end_station_id
+            description: "ID of end station"
+          - name: start_lat
+            description: "Latitude of start location"
+          - name: start_lng
+            description: "Longitude of start location"
+          - name: end_lat
+            description: "Latitude of end location"
+          - name: end_lng
+            description: "Longitude of end location"
+          - name: member_casual
+            description: "Rider type: member or casual"

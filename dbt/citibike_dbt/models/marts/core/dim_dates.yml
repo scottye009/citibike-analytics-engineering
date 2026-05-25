@@ -1,0 +1,25 @@
+version: 2
+
+models:
+  - name: dim_dates
+    description: "date dimension derived from trip dates in stg_trips"
+
+    columns:
+      - name: date_day
+        description: "calendar date"
+        tests:
+          - not_null
+          - unique
+
+      - name: year
+        description: "calendar year"
+        tests:
+          - not_null
+
+      - name: month_num
+        description: "calendar month number"
+        tests:
+          - not_null
+
+      - name: is_weekend
+        description: "true if the date falls on a weekend"

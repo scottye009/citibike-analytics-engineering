@@ -1,0 +1,26 @@
+version: 2
+
+models:
+  - name: stg_trips
+    description: "staging model for citibike trip-level data loaded from raw.trips_raw"
+
+    columns:
+      - name: trip_id
+        description: "unique trip identifier from the source system"
+        tests:
+          - not_null
+
+      - name: started_at
+        description: "parsed trip start timestamp"
+        tests:
+          - not_null
+
+      - name: ended_at
+        description: "parsed trip end timestamp"
+        tests:
+          - not_null
+
+      - name: rider_type
+        description: "member or casual rider classification"
+        tests:
+          - not_null

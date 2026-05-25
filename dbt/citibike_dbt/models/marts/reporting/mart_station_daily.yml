@@ -1,0 +1,29 @@
+version: 2
+
+models:
+  - name: mart_station_daily
+    description: "daily station-level Citi Bike operational metrics"
+
+    columns:
+      - name: date_day
+        description: "trip date"
+        tests:
+          - not_null
+
+      - name: station_id
+        description: "station identifier"
+        tests:
+          - not_null
+
+      - name: trips_started
+        description: "number of trips started at this station on this date"
+        tests:
+          - not_null
+
+      - name: trips_ended
+        description: "number of trips ended at this station on this date"
+        tests:
+          - not_null
+
+      - name: net_flow
+        description: "trips ended minus trips started; positive means net inflow, negative means net outflow"

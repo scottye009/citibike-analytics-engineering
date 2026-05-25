@@ -1,0 +1,21 @@
+version: 2
+
+models:
+  - name: dim_stations
+    description: "station dimension built from start and end station fields in trip data"
+
+    columns:
+      - name: station_id
+        description: "station identifier"
+        tests:
+          - not_null
+          - unique
+
+      - name: station_name
+        description: "station name"
+
+      - name: latitude
+        description: "station latitude"
+
+      - name: longitude
+        description: "station longitude"

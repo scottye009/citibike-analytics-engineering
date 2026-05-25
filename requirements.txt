@@ -1,0 +1,24 @@
+# Core dependencies
+requests
+pandas
+pyarrow
+numpy
+
+# Google Cloud Platform
+google-cloud-bigquery
+google-cloud-storage
+
+# Data processing
+pyspark
+# dbt-core
+# dbt-bigquery
+
+# Orchestration (to be added later)
+# apache-airflow
+
+# Testing & Quality
+# pytest
+# great-expectations
+
+# Utilities
+# python-dotenv

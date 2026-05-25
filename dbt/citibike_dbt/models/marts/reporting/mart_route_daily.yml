@@ -1,0 +1,26 @@
+version: 2
+
+models:
+  - name: mart_route_daily
+    description: "daily route-level metrics by start and end station"
+
+    columns:
+      - name: date_day
+        description: "trip date"
+        tests:
+          - not_null
+
+      - name: start_station_id
+        description: "origin station id"
+        tests:
+          - not_null
+
+      - name: end_station_id
+        description: "destination station id"
+        tests:
+          - not_null
+
+      - name: trip_count
+        description: "number of trips on this route for this date"
+        tests:
+          - not_null
